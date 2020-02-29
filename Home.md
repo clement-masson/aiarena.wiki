@@ -1,7 +1,7 @@
 # Summary
 
 1. [[Installation|Home#installation]]
-2. [[What is in the package ?|Home#What-is-in-the-package]]
+2. [[What is in the package ?|Home#what-is-in-the-package-]]
 3. [[How to use it ?|Home#how-do-i-use-it-]]
 
 # Installation
