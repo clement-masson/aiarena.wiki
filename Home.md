@@ -6,17 +6,17 @@
 
 # Installation
 
-You need python3 (python2 not tested). In the following commands, pip refers to python3 pip.
+You need at least python3.6. In the following commands, pip refers to python3 pip.
 
 For a system-wide installation : 
 
-`pip install git+https://github.com/clement-masson/IN104_simulateur.git@master`
+`pip install git+https://github.com/clement-masson/aiarena.git@master`
 
 **If you want a user installation or do not have permissions for a system install :** 
 
-`pip install --user git+https://github.com/clement-masson/IN104_simulateur.git@master`
+`pip install --user git+https://github.com/clement-masson/aiarena.git@master`
 
-# What does come with the simulator ?
+# What does come with the package ?
 
 The simulator provides the core components needed to  launch a game of draughts between two AIs and let you use them to implement your own AI. The simulator also comes with all what is needed to let a human play against an AI or another human. [[Rules|Rules]] are tunable so that you can play with checkers (English draughts) rules or with International rules.
 
