@@ -37,7 +37,7 @@ More help about how to create its own AI is available on [[the AI requisites pag
 
 To actually launch a game, you'll just need to create a tiny python script in which you import the package and create a Game instance with the appropriate arguments (basically AIs instances and game parameters) and run the game.
 
-Here is a runnable example to launch a game between a human and an AI called 'myAI' defined in the module named 'myAI.py' located in the same directory as the file containing this script:
+Here is a runnable example to launch a game of Chess between a human and an AI called 'myAI' defined in the module named 'myAI.py' located in the same directory as the file containing this script:
 
     import aiarena
     from myAI import myAI
@@ -46,7 +46,7 @@ Here is a runnable example to launch a game between a human and an AI called 'my
     human_time = 10 #the human will have 10 secs to play
     brain2 = myAI()
     ai_time = 1 #the AI will only have 1 sec to play
-    game = aiarena.Game(brain1, human_time, brain2, ai_time)
+    game = aiarena.Game(aiarena.chess, brain1, human_time, brain2, ai_time)
     game.displayLevel = 1   # this prints the board after each move
     game.runGame()
     print(game.pgn) #print the summary of the game. 
