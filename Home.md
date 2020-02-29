@@ -39,19 +39,19 @@ To actually launch a game, you'll just need to create a tiny python script in wh
 
 Here is a runnable example to launch a game between a human and an AI called 'myAI' defined in the module named 'myAI.py' located in the same directory as the file containing this script:
 
-    import IN104_simulateur as simu
+    import aiarena
     from myAI import myAI
     
-    brain1 = simu.ManualBrain()
+    brain1 = aiarena.ManualBrain()
     human_time = 10 #the human will have 10 secs to play
     brain2 = myAI()
     ai_time = 1 #the AI will only have 1 sec to play
-    game = simu.Game(brain1, human_time, brain2, ai_time)
+    game = aiarena.Game(brain1, human_time, brain2, ai_time)
     game.displayLevel = 1   # this prints the board after each move
     game.runGame()
-    print(game.pdn) #print the summary of the game. 
+    print(game.pgn) #print the summary of the game. 
 
-PDN stands for [Portable Draughts Notation](https://en.wikipedia.org/wiki/Portable_Draughts_Notation)
+PGN stands for Portable Game Notation
 
 # Create your own AI
 
