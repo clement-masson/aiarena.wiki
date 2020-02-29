@@ -1,12 +1,6 @@
 # How can I create my own AI ?
 
-It's a good idea to implement your AI as a class. This way you will be able to instantiate two different instances with their own internal state and make them fight against each other.
-
-You should carefully read the doc about [[GameState|GameState]], [[BoardState|BoardState]] and [[Cell|Cell]] to be aware of the methods they provide.
-
-To be a valid AI the simulator can use, the AI you code must provide some methods listed below.
-
-# Constraints
+To be used by a Game instance, your AI should be a class implementing:
 - a play method. This method will be the one called by the Game instance everytime it is your AI's turn. Through the arguments of the method, the game will give your AI the current state of the game and a deadline before which your AI must return a response. The signature of play is the following: 
 `GameState play(self, GameState gS, Deadline dl)`
   + Inputs:
@@ -41,3 +35,6 @@ Then you play against this AI as described in the [[home|Home#how-do-i-use-it-]]
 Of course this AI would not work as such since the play method should return a GameState (here the simulator would raise an InvalidMove error).
 
 Your AI constructor (`__init__`) could take arguments such as a name or parameters influencing the actual behaviour, such that you can instantiate two AIs with different parameters.
+
+
+You should carefully read the doc about [[GameState|GameState]], [[BoardState|BoardState]] and [[Cell|Cell]] to be aware of the methods they provide.
