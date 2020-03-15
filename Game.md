@@ -46,4 +46,4 @@ Once the game has ended (the call to `start` has terminated) -either with or wit
 
 2. `gameObject.log` is a string containing much information about the course of the game. It contains the display of every gameStates, the possible moves as determined by the simulator, the computing time for each player at each turn and a summary of the game if it ended with no error
 
-3. `gameObject.pgn` is a string containing the [Portable Draughts Notation](https://en.wikipedia.org/wiki/Portable_Draughts_Notation) of the game. If the game terminated because of an error, it will not be properly set (`None`).
+3. `gameObject.pgn` is a string containing the [Portable Game Notation](https://en.wikipedia.org/wiki/Portable_Game_Notation) of the game. If the game terminated because of an error, it will not be properly set (`None`).
