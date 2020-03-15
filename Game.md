@@ -1,28 +1,20 @@
 # Creating a game instance
 
-A Game instance is created by providing the constructor with 4 (required) arguments:
+A Game instance is created by providing the constructor with 5 (required) arguments:
 
-1. an [[AI instance|Create-your-own-AI]] for the starting player (player1)
-2. a (positive) number representing the amount of time player1 has to choose his move
-3. an [[AI instance|Create-your-own-AI]] for the second player (player2)
-4. a (positive) number representing the amount of time player2 has to choose his move
+1. one of the possible game module (chess, checkers, abaole, ...)
+2. an [[AI instance|Create-your-own-AI]] for the starting player (player1)
+3. a (positive) number representing the amount of time player1 has to choose his move
+4. an [[AI instance|Create-your-own-AI]] for the second player (player2)
+5. a (positive) number representing the amount of time player2 has to choose his move
 
-There are also 2 facultative arguments:
-- config : a configuration dictionary defining the parameters of the game.
-These parameters, addressed by the dictionnary keys, are:
-  + `nRows` : int : the dimension of the board (which is supposed to be a square). It must be a multiple of 2 bigger than (or equal to) 4.
-  + `nPieces` : int : the number of pieces a player starts with. The initial layout of pieces on the board is as follows : assuming we watch the board from above, for the "bottom player", we start by putting a man at the bottom left corner and then put a man every two cells to the right. When we reach the end of a row, we go to the row just above, starting by the cell 2nd cell of the row if we started the one bellow from the first cell
-  + `whiteStarts` : boolean : if True, the starting player (player1, represented by the AI given as 1rst argument) will be referred to as the white player. Else, it will be referred as black.
+There is also one optional argument: "gameConfig"
+gameConfig is a dictionary whose key/values are given to the GameState constructor of the  module (the first argument given).
+Its content is therefor specific to the kind of game.
 
-The default configuration (if none given) is:
+Currently, Abalone, Chess and Connect4 do not accept any gameConfig options.
+See [[here|]] to know about gameConfig arguments of  checkers.
 
-`defaultConfig = {   'nRows': 8, 'nPieces': 12, 'whiteStarts':True, 'noCaptureMax': 25 }`
-
-- rules : a dictionnary containing the [[rules|Rules]] of the game.
-
-The complete signature of the Game constructor is therefor:
-
-**gameObject = Game(IAinstance, timeLimit, IAinstance, timeLimit [, config, rules, Nlimit] )**
 
 # Launching the game
 
