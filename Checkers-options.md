@@ -4,7 +4,7 @@ This dictionary can contain:
 - a 'rules' dictionary
 
 ## The Config dictionary
-These parameters, addressed by the dictionnary keys, are:
+It can contain:
   + `nRows` : int : the dimension of the board (which is supposed to be a square). It must be a multiple of 2 bigger than (or equal to) 4.
   + `nPieces` : int : the number of pieces a player starts with. The initial layout of pieces on the board is as follows : assuming we watch the board from above, for the "bottom player", we start by putting a man at the bottom left corner and then put a man every two cells to the right. When we reach the end of a row, we go to the row just above, starting by the cell 2nd cell of the row if we started the one bellow from the first cell
   + `whiteStarts` : boolean : if True, the starting player (player1, represented by the AI given as 1rst argument) will be referred to as the white player. Else, it will be referred as black.
@@ -13,18 +13,8 @@ The default configuration (if none given) is:
 
 `defaultConfig = {   'nRows': 8, 'nPieces': 12, 'whiteStarts':True, 'noCaptureMax': 25 }`
 
-- rules : a dictionnary containing the [[rules|Rules]] of the game.
 
-The complete signature of the Game constructor is therefor:
-
-**gameObject = Game(IAinstance, timeLimit, IAinstance, timeLimit [, config, rules, Nlimit] )**
-
-## The tules dictionary
-You have the ability to set some of the rules of a game by giving a `rules` argument (a dictionary in practice) to the [[Game|Game]] constructor : 
-```
-import IN104_simulateur as simu
-myGame = simu.Game(#ai1, timeLimit1, #ai2, timeLimit2, rules=rules)
-```
+## The rules dictionary
 There are 4 different rules you you can set, which are listed below.
 This makes it possible to play with either [International rules](https://en.wikipedia.org/wiki/International_draughts), [English Draughts rules](https://en.wikipedia.org/wiki/English_draughts) (checkers) or some custom rules of yours.
 
