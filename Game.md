@@ -23,7 +23,7 @@ gameObject = aiarena.Game(aiarena.checkers, player1, time1, player2, time2, game
 
 # Launching the game
 
-Once a game has been created, with all the parameters needed, as above, one just need to call the `runGame()` method to actually launch the game:
+Once a game has been created, with all the parameters needed, as above, one just need to call the `start()` method to actually launch the game:
 ```
 gameObject.start()
 ```
