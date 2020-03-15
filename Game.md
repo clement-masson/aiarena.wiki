@@ -13,7 +13,7 @@ gameConfig is a dictionary whose key/values are given to the GameState construct
 Its content is therefor specific to the kind of game.
 
 Currently, Abalone, Chess and Connect4 do not accept any gameConfig options.
-See [[here|]] to know about gameConfig arguments of checkers.
+See [[here|Checkers-options]] to know about gameConfig arguments of checkers.
 
 ```
 import aiarena
