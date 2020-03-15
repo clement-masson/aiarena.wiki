@@ -12,5 +12,5 @@ At every turn of the corresponding player, it will prompt the available moves an
     brain2 = aiarena.ManualBrain()
     timeLimit = 10 # each player will have 10 seconds to play
     game = aiarena.Game(aiarena.checkers, brain1, timeLimit, brain2, timeLimit)
-    game.runGame()
+    game.start()
     print(game.pgn) # display the game summary
