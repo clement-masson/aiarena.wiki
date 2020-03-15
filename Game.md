@@ -2,7 +2,7 @@
 
 A Game instance is created by providing the constructor with 5 (required) arguments:
 
-1. one of the possible game module (chess, checkers, abaole, ...)
+1. one of the possible game module (chess, checkers, abalone, ...)
 2. an [[AI instance|Create-your-own-AI]] for the starting player (player1)
 3. a (positive) number representing the amount of time player1 has to choose his move
 4. an [[AI instance|Create-your-own-AI]] for the second player (player2)
@@ -13,20 +13,25 @@ gameConfig is a dictionary whose key/values are given to the GameState construct
 Its content is therefor specific to the kind of game.
 
 Currently, Abalone, Chess and Connect4 do not accept any gameConfig options.
-See [[here|]] to know about gameConfig arguments of  checkers.
+See [[here|]] to know about gameConfig arguments of checkers.
 
+```
+import aiarena
+# create or import your AI player1 and player2 here
+gameObject = aiarena.Game(aiarena.checkers, player1, time1, player2, time2, gameConfig)
+```
 
 # Launching the game
 
 Once a game has been created, with all the parameters needed, as above, one just need to call the `runGame()` method to actually launch the game:
 ```
-gameObject.runGame()
+gameObject.start()
 ```
 An example is also given on the [[home page of the wiki | Home#how-do-i-use-it-]]
 
 # The Game status, logs and summary
 
-Once the game has ended (the call to `runGame` has terminated) -either with or without error-, you can retrieve information about the course and issue of the game in several ways through 3 attributes of the gameObject:
+Once the game has ended (the call to `start` has terminated) -either with or without error-, you can retrieve information about the course and issue of the game in several ways through 3 attributes of the gameObject:
 
 1. `gameObject.status` is a dictionnary containing the following fields:
   - gameObject.status['success'] : `bool` : is `False` if the game terminated because of an error (be it a error of a player or an internal error). It is `True` if it ended because of a Draw or a defeat of one of the players
@@ -41,4 +46,4 @@ Once the game has ended (the call to `runGame` has terminated) -either with or w
 
 2. `gameObject.log` is a string containing much information about the course of the game. It contains the display of every gameStates, the possible moves as determined by the simulator, the computing time for each player at each turn and a summary of the game if it ended with no error
 
-3. `gameObject.pdn` is a string containing the [Portable Draughts Notation](https://en.wikipedia.org/wiki/Portable_Draughts_Notation) of the game. If the game terminated because of an error, it will not be properly set (`None`).
+3. `gameObject.pgn` is a string containing the [Portable Draughts Notation](https://en.wikipedia.org/wiki/Portable_Draughts_Notation) of the game. If the game terminated because of an error, it will not be properly set (`None`).
