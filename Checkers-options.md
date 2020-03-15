@@ -12,3 +12,24 @@ The default configuration (if none given) is:
 The complete signature of the Game constructor is therefor:
 
 **gameObject = Game(IAinstance, timeLimit, IAinstance, timeLimit [, config, rules, Nlimit] )**
+
+
+You have the ability to set some of the rules of a game by giving a `rules` argument (a dictionary in practice) to the [[Game|Game]] constructor : 
+```
+import IN104_simulateur as simu
+myGame = simu.Game(#ai1, timeLimit1, #ai2, timeLimit2, rules=rules)
+```
+There are 4 different rules you you can set, which are listed below.
+This makes it possible to play with either [International rules](https://en.wikipedia.org/wiki/International_draughts), [English Draughts rules](https://en.wikipedia.org/wiki/English_draughts) (checkers) or some custom rules of yours.
+
+The tunable rules are the following : 
+* `rules['menCaptureBackward']` : `bool`: if `True` then men can capture by jumping an opponent piece both forward or backward (as in International rules). Else, only forward (as in checkers).
+* `rules['kingsCanFly']` : `bool`: if `True` then the kings (actually queens) can move and capture several cells away. See the figures below.
+* `rules['menMustStop']` : `bool`: if `True` then : if a man arrives on the last line after having captured some oponent piece(s), then it has to stop there even if it is in position allowing for further captures.
+* `rules['noCaptureMax']` : `int`: this integer is used to declare a DRAW if there has been no capturing move for more (or equal) than this number of turns.
+
+About the Queen movements: 
+
+![Queens moves](http://www.ffjd.fr/lib/diagramme-fleche.php?position=B:D28&fleche=F:28,22,17,11,06/F:28,23,19,14,10,05/F:28,32,37,41,46/F:28,33,39,44,50)  ![Queen capture](http://www.ffjd.fr/lib/diagramme-fleche.php?position=B:D46/N:23&fleche=F:46,19,14,10,05)  ![Queen rafle](http://www.ffjd.fr/lib/diagramme-fleche.php?position=B:D41,49/N:19,09,12,38,10&fleche=F:41,14,03,21,43)
+
+Images from [http://www.ffjd.fr](http://www.ffjd.fr/Web/index.php?page=reglesdujeu)
