@@ -27,13 +27,13 @@ The cell instances of the Chess module have two attributes :
 * cell.isWhite : if the cell is not empty, this tells whether the piece in this cell is white or black.
 
 ## Cell types
-* Cell.NONE
-* Cell.PAWN
-* Cell.ROOK
-* Cell.KNIGHT
-* Cell.BISHOP
-* Cell.QUEEN
-* Cell.KING
+* chess.cell.NONE
+* chess.cell.PAWN
+* chess.cell.ROOK
+* chess.cell.KNIGHT
+* chess.cell.BISHOP
+* chess.cell.QUEEN
+* chess.cell.KING
 
 ## Example
 
