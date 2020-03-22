@@ -33,4 +33,4 @@ Therefore, below is the most basic skeleton of an AI called 'myAI' put in a file
 Then you play against this AI as described in the [[home|Home#how-do-i-use-it-]] page.
 Of course this AI would not work as such since the play method should return a Move (here the Game instance would raise an InvalidMove error).
 
-You should carefully read the doc about [[GameState|GameState]] and [[Cell|Cell]] to be aware of the methods they provide.
+You should carefully read the doc about [[GameState|GameState-Interface]] and Cell class of the game to be aware of the methods they provide.
