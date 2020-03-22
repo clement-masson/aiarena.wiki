@@ -13,7 +13,7 @@ Each game type of game has of course its own features but all have some attribut
 * `gameState.findNextStates()` : returns all reachable states for the next player. This is basically a shortcut for finding the possible moves and applying each move to the current state.
 * `gameState.copy()` : returns a deep copy of the state
 * `gameState.getCell(i, j)` : returns the content of the cell whose coordinates are (i,j)
-* `gS.display()` : print a visual representation of the game state.
+* `gameState.display()` : print a visual representation of the game state.
 
 
 ## Use case example
@@ -24,3 +24,6 @@ Each game type of game has of course its own features but all have some attribut
 
     # find the possible reachable states from this one
     possible_moves = gS.findPossibleMoves()
+
+    # Get the content of the board for the first possible move.
+    boardstate = gS.findNextStates()[0].cells
