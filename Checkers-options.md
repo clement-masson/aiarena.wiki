@@ -6,12 +6,11 @@ This dictionary can contain:
 ## The Config dictionary
 It can contain:
   + `nRows` : int : the dimension of the board (which is supposed to be a square). It must be a multiple of 2 bigger than (or equal to) 4.
-  + `nPieces` : int : the number of pieces a player starts with. The initial layout of pieces on the board is as follows : assuming we watch the board from above, for the "bottom player", we start by putting a man at the bottom left corner and then put a man every two cells to the right. When we reach the end of a row, we go to the row just above, starting by the cell 2nd cell of the row if we started the one bellow from the first cell
-  + `whiteStarts` : boolean : if True, the starting player (player1, represented by the AI given as 1rst argument) will be referred to as the white player. Else, it will be referred as black.
+  + `nPieces` : int : the number of pieces a player starts a game with.
 
 The default configuration (if none given) is:
 
-`defaultConfig = {   'nRows': 8, 'nPieces': 12, 'whiteStarts':True, 'noCaptureMax': 25 }`
+`defaultConfig = { 'nRows': 8, 'nPieces': 12 }`
 
 
 ## The rules dictionary
@@ -22,7 +21,7 @@ The tunable rules are the following :
 * `rules['menCaptureBackward']` : `bool`: if `True` then men can capture by jumping an opponent piece both forward or backward (as in International rules). Else, only forward (as in checkers).
 * `rules['kingsCanFly']` : `bool`: if `True` then the kings (actually queens) can move and capture several cells away. See the figures below.
 * `rules['menMustStop']` : `bool`: if `True` then : if a man arrives on the last line after having captured some oponent piece(s), then it has to stop there even if it is in position allowing for further captures.
-* `rules['noCaptureMax']` : `int`: this integer is used to declare a DRAW if there has been no capturing move for more (or equal) than this number of turns.
+* `rules['noCaptureMax']` : `int`: the number of move without capture before the game is declared a Draw.
 
 About the Queen movements: 
 
