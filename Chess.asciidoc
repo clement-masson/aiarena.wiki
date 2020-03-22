@@ -1,7 +1,7 @@
 # Chess
 
 ## GameState
-The Chess' GameState class does not have specific attributes or methods in addition to the common GameState-Interface[GameState-Interface]
+The Chess' GameState class does not have specific attributes or methods in addition to the common https://github.com/clement-masson/aiarena/wiki/GameState-Interface[GameState Interface]
 
 ## Cell numbering
 
