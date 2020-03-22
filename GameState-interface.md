@@ -1,13 +1,30 @@
 All available games in the package implement a GameState class whose instances hold the state of a game at a given time.
 Each game type of game has of course its own features but all have some attributes and methods in common :
 
+## Creation
+All games allow creating a starting position game state by calling the GameState constructor : 
 
+```
+import aiarena
+my_gamestate = aiarena.checkers.GameState()
+my_gamestate = aiarena.chess.GameState()
+my_gamestate = aiarena.connect4.GameState()
+my_gamestate = aiarena.abalone.GameState()
+```
+
+In addition, each game may accept other arguments. For instance, see [[Checkers-Options|Checkers-Options]]
 
 ## Member variables
+Each kind of game (chess, checkers, ...) has specific attributes. Nonetheless, all share some common attributes
+
+* `gameState.cells` : list of Cell objects (game specific) : state of the board
 * `gameState.isWhiteTurn` : boolean : True if it is the White player's turn 
-* `gameState.cells` : list of [[cells|Cell]] : list of the content of all cells on the board
+
+If not mentioned otherwise, white players always start a game.
 
 ## Member functions
+Here are the methods that are available in the GameState class of all game kinds.
+
 * `gameState.findPossibleMoves()` : returns all the authorized moves in the current game state
 * `gameState.doMove(move, inplace=False)` : applies the given move to the current game state. If `inplace` is set to `True`, the move is applied to gameState directly. If `inplace` = `False`, it creates a copy of gameState and applies the move to it.
 * `gameState.findNextStates()` : returns all reachable states for the next player. This is basically a shortcut for finding the possible moves and applying each move to the current state.
@@ -27,3 +44,7 @@ Each game type of game has of course its own features but all have some attribut
 
     # Get the content of the board for the first possible move.
     boardstate = gS.findNextStates()[0].cells
+
+    # Display the second possible state
+    gS.findNextStates()[1].display()
+
