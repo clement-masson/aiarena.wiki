@@ -1,11 +1,11 @@
 # Chess
 
 ## GameState
-The Chess' GameState class does not have specific attributes or methods in addition to the common [[GameState Interface|GameState-Interface]]
+The Chess' GameState class does not have specific attributes or methods in addition to the common GameState-Interface[GameState-Interface]
 
 ## Cell numbering
 
-The cells attribute of the Chess GameState class is a list of cells of size 64.
+The cells attribute of the GameState class is a list of cells of size 64.
 The position i in the list correspond to a position on the board, which is given by the diagram below : 
 
  ,----------------,    ,------------------------,
