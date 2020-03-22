@@ -1,7 +1,9 @@
 # Chess
 
 ## GameState
-The Chess' GameState class does not have specific attributes or methods in addition to the common https://github.com/clement-masson/aiarena/wiki/GameState-Interface[GameState Interface]
+In addition to the common https://github.com/clement-masson/aiarena/wiki/GameState-Interface[GameState Interface], the Chess' GameState class has the specific attributes : 
+
+* noPawnNoCapture : the number of move since the last capture or pawn move. It is used to declare a draw when it goes over some threshold (usually 50).
 
 ## Cell numbering
 
