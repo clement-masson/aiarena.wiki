@@ -1,8 +1,8 @@
 All available games in the package implement a GameState class whose instances hold the state of a game at a given time.
-Each game type of game has of course its own features but all have some attributes and methods in common :
+Each game type of game has of course its own features but all have some attributes and methods in common
 
 ## Creation
-All games allow creating a starting position game state by calling the GameState constructor : 
+All game types allow creating a starting position state by calling the GameState constructor : 
 
 ```
 import aiarena
