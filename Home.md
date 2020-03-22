@@ -27,9 +27,9 @@ Currently, the available games are :
 - Abalone
 
 Each type of game has its own:
--  [[GameState|GameState]] class which encapsulates a game state (the boardState plus other needed variable to entirely describe the game state)
-- [[Move|Move]] class which represent a possible move
-- [[Cell|Cell]] class which represent the content of a cell on the board
+-  [[GameState|GameState-Interface]] class which encapsulates a game state (the boardState plus other needed variable to entirely describe the game state)
+- Move class which represent a possible move
+- Cell class which represent the content of a cell on the board
 
 More help about how to create its own AI is available on [[the AI requisites page|Create-your-own-AI]].
 
