@@ -21,10 +21,10 @@ The position i in the list correspond to a position on the board, which is given
 
 ## Cell Class
 
-The Cell class of the Chess module defines two methods :
+The cell instances of the Chess module have two attributes :
 
-* cell.type() : returns the content of the cell. See the list bellow to know the possible values returned by "type".
-* cell.isWhite() : if the cell is not empty, this methods tell whether the piece in this cell is white or black.
+* cell.type : the content of the cell. See the list bellow to know the possible values of "type".
+* cell.isWhite : if the cell is not empty, this tells whether the piece in this cell is white or black.
 
 ## Cell types
 * Cell.NONE
@@ -38,5 +38,11 @@ The Cell class of the Chess module defines two methods :
 ## Example
 
 ```
-
+>>> import aiarena
+>>> g = aiarena.chess.GameState()
+>>> c = g.cells[0]
+>>> c.isWhite
+True
+>>> c.type == aiarena.chess.cell.ROOK
+True
 ```
