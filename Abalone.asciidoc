@@ -1,7 +1,12 @@
 # Connect4
 
 ## GameState
-The Connect4' GameState has no specific attribute or method in addition to the common https://github.com/clement-masson/aiarena/wiki/GameState-Interface[GameState Interface]. 
+In addition to the common https://github.com/clement-masson/aiarena/wiki/GameState-Interface[GameState Interface], the Abalone's GameState class has the specific attributes : 
+
+* capturedWhiteBalls : the number of white marbles captured by black.
+* capturedBlackBalls : the number of black marbles captured by white.
+
+A player wins the game when it has captured 3 marbles of the opposite player.
 
 ## Cell numbering
 
@@ -11,16 +16,22 @@ The position i in the list correspond to a position on the board.
 
 Below is an EXAMPLE in the default case HEIGHT = 6, WIDTH = 7. 
 
- ,----------------------,
- | 35 36 37 38 39 40 41 |
- | 28 29 30 31 32 33 34 |
- | 21 22 23 24 25 26 27 |
- | 14 15 16 17 18 19 20 |
- |  7  8  9 10 11 12 13 |
- |  0  1  2  3  4  5  6 |
- '----------------------'
+ ,------------------,    ,------------------,
+ |    ● ● ● ● ●     |    |    5657585960    |
+ |   ● ● ● ● ● ●    |    |   505152535455   |
+ |  ● ● ● ● ● ● ●   |    |  43444546474849  |
+ | ● ● ● ● ● ● ● ●  |    | 3536373839404142 |
+ |● ● ● ● ● ● ● ● ● |    |262728293031323334|
+ | ● ● ● ● ● ● ● ●  |    | 1819202122232425 |
+ |  ● ● ● ● ● ● ●   |    |  11121314151617  |
+ |   ● ● ● ● ● ●    |    |    5 6 7 8 910   |
+ |    ● ● ● ● ●     |    |     0 1 2 3 4    |
+ '------------------'    '------------------'
 
 You can directly access the cell of row i and column j with the GameState.getCell(i,j) method.
+A column is a line parallel to the bottom left side.
+For instance, the column 0 is the set of cells : 0, 5, 11, 18, 26
+The column 8 is made of cell: 34, 42, 49, 55, 60
 
 ## Cell Class
 
@@ -29,16 +40,16 @@ The cell instances of the Chess module have just one useful attribute :
 * cell.color : one of the 3 possible cell types below.
 
 ## Cell types
-* connect4.cell.NONE
-* connect4.cell.WHITE
-* connect4.cell.BLACK
+* abalone.cell.NONE
+* abalone.cell.WHITE
+* abalone.cell.BLACK
 
 ## Example
 
 ```
 >>> import aiarena
->>> g = aiarena.connect4.GameState()
+>>> g = aiarena.abalone.GameState()
 >>> c = g.cells[0]
->>> c.color == aiarena.connect4.cell.NONE
+>>> c.color == aiarena.abalone.cell.WHITE
 True
 ```
