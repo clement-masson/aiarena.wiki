@@ -1,7 +1,7 @@
 # Connect4
 
 ## GameState
-In addition to the common https://github.com/clement-masson/aiarena/wiki/GameState-Interface[GameState Interface], the Connect4' GameState class has the specific attributes : 
+The Connect4' GameState has no specific attribute or method in addition to the common https://github.com/clement-masson/aiarena/wiki/GameState-Interface[GameState Interface]. 
 
 * noCaptureCounter : the number of move since the last capture. It is used to declare a draw when it goes over some threshold (usually 25).
 
@@ -13,14 +13,14 @@ The position i in the list correspond to a position on the board.
 
 Below is an EXAMPLE in the default case HEIGHT = 6, WIDTH = 7. 
 
-,----------------------,
-| 35 36 37 38 39 40 41 |
-| 28 29 30 31 32 33 34 |
-| 21 22 23 24 25 26 27 |
-| 14 15 16 17 18 19 20 |
-|  7  8  9 10 11 12 13 |
-|  0  1  2  3  4  5  6 |
-'----------------------'
+ ,----------------------,
+ | 35 36 37 38 39 40 41 |
+ | 28 29 30 31 32 33 34 |
+ | 21 22 23 24 25 26 27 |
+ | 14 15 16 17 18 19 20 |
+ |  7  8  9 10 11 12 13 |
+ |  0  1  2  3  4  5  6 |
+ '----------------------'
 
 You can directly access the cell of row i and column j with the GameState.getCell(i,j) method.
 
