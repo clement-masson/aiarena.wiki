@@ -11,48 +11,36 @@ The cells attribute of the GameState class is a list of cells of size GameState.
 
 The position i in the list correspond to a position on the board. 
 
-Below is an EXAMPLE in the case HEIGHT = WIDTH = 8. 
+Below is an EXAMPLE in the default case HEIGHT = 6, WIDTH = 7. 
 
-  ,----------------,    ,----------------,
-0 |   *   *   *   *|    |   0   1   2   3|
-1 | *   *   *   *  |    | 4   5   6   7  |
-2 |   *   *   *   *|    |   8   9  10  11|
-3 |                |    |12  13  14  15  |
-4 |                |    |  16  17  18  19|
-5 | o   o   o   o  |    |20  21  22  23  |
-6 |   o   o   o   o|    |  24  25  26  27|
-7 | o   o   o   o  |    |28  29  30  31  |
-  '----------------'    '----------------'
-    0 1 2 3 4 5 6 7
+,----------------------,
+| 35 36 37 38 39 40 41 |
+| 28 29 30 31 32 33 34 |
+| 21 22 23 24 25 26 27 |
+| 14 15 16 17 18 19 20 |
+|  7  8  9 10 11 12 13 |
+|  0  1  2  3  4  5  6 |
+'----------------------'
 
-
-You can access the cell of row i and column j with the GameState.getCell(i,j) method.
+You can directly access the cell of row i and column j with the GameState.getCell(i,j) method.
 
 ## Cell Class
 
-The cell instances of the Chess module have two attributes :
+The cell instances of the Chess module have just one useful attribute :
 
-* cell.type : the content of the cell. See the list bellow to know the possible values of "type".
-* cell.isWhite : if the cell is not empty, this tells whether the piece in this cell is white or black.
+* cell.color : one of the 3 possible cell types below.
 
 ## Cell types
 * checkers.cell.NONE
-* checkers.cell.MAN
-* checkers.cell.KING
+* checkers.cell.WHITE
+* checkers.cell.BLACK
 
 ## Example
 
 ```
 >>> import aiarena
->>> g = aiarena.checkers.GameState()
+>>> g = aiarena.connect4.GameState()
 >>> c = g.cells[0]
->>> c.isWhite
-False
->>> c.type == aiarena.checkers.cell.MAN
-True
->>> c = g.getCell(7,6)
->>> c.isWhite
-True
->>> c.type == aiarena.checkers.cell.MAN
+>>> c.color == aiarena.connect4.cell.NONE
 True
 ```
