@@ -7,7 +7,7 @@ In addition to the common https://github.com/clement-masson/aiarena/wiki/GameSta
 
 ## Cell numbering
 
-The cells attribute of the GameState class is a list of cells of size HEIGHT x WIDTH.
+The cells attribute of the GameState class is a list of cells of size GameState.nRows x GameState.nRows.
 
 The position i in the list correspond to a position on the board. 
 
