@@ -29,9 +29,9 @@ The cell instances of the Chess module have just one useful attribute :
 * cell.color : one of the 3 possible cell types below.
 
 ## Cell types
-* checkers.cell.NONE
-* checkers.cell.WHITE
-* checkers.cell.BLACK
+* connect4.cell.NONE
+* connect4.cell.WHITE
+* connect4.cell.BLACK
 
 ## Example
 
