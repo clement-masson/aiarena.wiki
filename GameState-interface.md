@@ -1,5 +1,6 @@
 All available games in the package implement a GameState class whose instances hold the state of a game at a given time.
-Each game type of game has of course its own features but all have some attributes and methods in common
+Each game type of game has of course its own features but all have some attributes and methods in common.
+In very game type, by convention, the first player to play is called the "white" player.
 
 ## Creation
 All game types allow creating a starting position state by calling the GameState constructor : 
@@ -30,6 +31,7 @@ Here are the methods that are available in the GameState class of all game kinds
 * `gameState.findNextStates()` : returns all reachable states for the next player. This is basically a shortcut for finding the possible moves and applying each move to the current state.
 * `gameState.copy()` : returns a deep copy of the state
 * `gameState.getCell(i, j)` : returns the content of the cell whose coordinates are (i,j)
+* `gameState.checkTermination()` : returns 0 if the game is not finished, 1 if player 1 (white) wins, 2 if player 2 wins, 3 if the game state is a draw.
 * `gameState.display()` : print a visual representation of the game state.
 
 
