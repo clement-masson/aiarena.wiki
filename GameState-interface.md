@@ -27,7 +27,7 @@ If not mentioned otherwise, white players always start a game.
 Here are the methods that are available in the GameState class of all game kinds.
 
 * `gameState.findPossibleMoves()` : returns all the authorized moves in the current game state
-* `gameState.doMove(move, inplace=False)` : applies the given move to the current game state. If `inplace` is set to `True`, the move is applied to gameState directly. If `inplace` = `False`, it creates a copy of gameState and applies the move to it.
+* `gameState.doMove(move)` : applies the given move to the current game state. The function is `inplace`: the move is applied to gameState directly. If you want to keep gameState unchanged, consider copying it before calling doMove.
 * `gameState.findNextStates()` : returns all reachable states for the next player. This is basically a shortcut for finding the possible moves and applying each move to the current state.
 * `gameState.copy()` : returns a deep copy of the state
 * `gameState.getCell(i, j)` : returns the content of the cell whose coordinates are (i,j)
