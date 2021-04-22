@@ -2,7 +2,7 @@
 
 ## GameState constructor
 
-The constructor takes 2 optional arguments 'config' and 'rules'
+The constructor takes 2 optional dictionaries 'config' and 'rules'. See https://github.com/clement-masson/aiarena/wiki/Checkers/#checkers-gamestate-options[this paragraph] for more details about these arguments.
 ```
 checkers_start_state = aiarena.checkers.GameState(config=defaultConfig, rules=defaultRules)
 ```
@@ -64,10 +64,9 @@ True
 True
 ```
 
-# Checkers GameState options
+# Constructor options
 
-When instantiating a Game of checkers, you can give a gameConfig dictionary.
-This dictionary can contain:
+When instantiating a Game of checkers, you can give :
 
 * a 'config' dictionary
 * a 'rules' dictionary
@@ -78,7 +77,7 @@ It can contain:
 * `nRows` : int : the dimension of the board (which is supposed to be a square). It must be a multiple of 2 bigger than (or equal to) 4.
 * `nPieces` : int : the number of pieces a player starts a game with.
 
-The default configuration (if none given) is:
+The default configuration (if none given) is aiarena.checkers.GameState.defaultConfig:
 
 `defaultConfig = { 'nRows': 8, 'nPieces': 12 }`
 
@@ -86,6 +85,20 @@ The default configuration (if none given) is:
 ## The Rules dictionary
 There are 4 different rules you you can set, which are listed below.
 This makes it possible to play with either https://en.wikipedia.org/wiki/International_draughts[International rules], https://en.wikipedia.org/wiki/English_draughts[English Draughts rules] (checkers) or some custom rules of yours.
+
+The default rules (if none given) is aiarena.checkers.GameState.CheckersRules:
+
+`CheckersRules = {'menCaptureBackward': False,
+                 'kingsCanFly': False,
+                 'menMustStop': True,
+                 'noCaptureMax': 16}`
+
+If you want to play an game of International Draughts, give the option : 
+rules = aiarena.checkers.GameState.InternatRules
+
+```
+initial_draughts_state = aiarena.checkers.GameState(rules = aiarena.checkers.GameState.InternatRules)
+```
 
 The tunable rules are the following : 
 
