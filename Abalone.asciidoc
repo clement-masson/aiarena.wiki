@@ -4,7 +4,7 @@
 
 The constructor takes 1 optional argument 'size', whose default value is 5.
 ```
-abalone_start_state = aiarena.abaole.GameState(size=5)
+abalone_start_state = aiarena.abalone.GameState(size=5)
 ```
 
 ## GameState attributes
