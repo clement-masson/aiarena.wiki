@@ -13,7 +13,7 @@ my_gamestate = aiarena.connect4.GameState()
 my_gamestate = aiarena.abalone.GameState()
 ```
 
-In addition, each game may accept other arguments. For instance, see [[Checkers-Options|Checkers-Options]]
+Each game has its own constructor's optional arguments. See the wiki page dedicated to the game for more details.
 
 ## Member variables
 Each kind of game (chess, checkers, ...) has specific attributes. Nonetheless, all share some common attributes
