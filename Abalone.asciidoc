@@ -21,7 +21,7 @@ The cells attribute of the GameState class is a list of cells of size GameState.
 
 The position i in the list correspond to a position on the board. 
 
-Below is an EXAMPLE in the default case HEIGHT = 6, WIDTH = 7. 
+Below is an EXAMPLE in the default case SIZE = 5. 
 
  ,------------------,    ,------------------,
  |    ● ● ● ● ●     |    |    5657585960    |
