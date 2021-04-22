@@ -1,6 +1,13 @@
 # Connect4
 
-## GameState
+## GameState constructor
+
+The constructor takes 2 optional arguments 'width' and 'height', whose default values are 7 and 6.
+```
+connect4_start_state = aiarena.connect4.GameState(width=7, height=6)
+```
+
+## GameState attributes
 The Connect4' GameState has no specific attribute or method in addition to the common https://github.com/clement-masson/aiarena/wiki/GameState-Interface[GameState Interface]. 
 
 ## Cell numbering
