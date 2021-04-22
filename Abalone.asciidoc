@@ -1,6 +1,13 @@
-# Connect4
+# Abalone
 
-## GameState
+## GameState constructor
+
+The constructor takes 1 optional argument 'size', whose default value is 5.
+```
+abalone_start_state = aiarena.abaole.GameState(size=5)
+```
+
+## GameState attributes
 In addition to the common https://github.com/clement-masson/aiarena/wiki/GameState-Interface[GameState Interface], the Abalone's GameState class has the specific attributes : 
 
 * capturedWhiteBalls : the number of white marbles captured by black.
