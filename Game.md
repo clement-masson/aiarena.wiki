@@ -1,24 +1,25 @@
 # Creating a game instance
 
-A Game instance is created by providing the constructor with 5 (required) arguments:
+A Game is create by calling its contructor : game = Game(module, ia1, timeLimit1, ia2, timeLimit2, gameConfig={})
 
-1. one of the possible game module (chess, checkers, abalone, ...)
+1. module: one of the possible game modules (chess, checkers, abalone, ...)
 2. an [[AI instance|Create-your-own-AI]] for the starting player (player1)
-3. a (positive) number representing the amount of time player1 has to choose his move
+3. a (positive) float representing the amount of time player1 has to choose his move
 4. an [[AI instance|Create-your-own-AI]] for the second player (player2)
-5. a (positive) number representing the amount of time player2 has to choose his move
-
-There is also one optional argument: "gameConfig"
-gameConfig is a dictionary whose key/values are given to the GameState constructor of the  module (the first argument given).
+5. a (positive) float representing the amount of time player2 has to choose his move
+6. gameConfig : a dictionary whose key/values are given to the GameState constructor of the  module (the first argument).
 Its content is therefor specific to the kind of game.
 
-Currently, Abalone, Chess and Connect4 do not accept any gameConfig options.
-Visit [[the Checkers-options page|Checkers-options]] to know about gameConfig arguments of checkers.
+Please refer to the wiki page of each game to know what argument can be given to its GameState constructor.
+
+Example : <br>
+The connect4 GameState constructor takes 2 optional arguments : a board width and height ([[see connect4 wiki page | Connect4]]).<br>
+Therefore, you can specify the board dimensions during Game creation using : <br>
 
 ```
 import aiarena
 # create or import your AI player1 and player2 here
-gameObject = aiarena.Game(aiarena.checkers, player1, time1, player2, time2, gameConfig)
+gameObject = Game(aiarena.connect4, ia1, timeLimit1, ia2, timeLimit2, gameConfig={'width': 8, 'height': 5})
 ```
 
 # Launching the game
